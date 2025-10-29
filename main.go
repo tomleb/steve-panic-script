@@ -82,8 +82,8 @@ func runWatcher(ctx context.Context, id int) {
 	}
 
 	// Seed the random number generator
-	baseSleep := 500 * time.Millisecond   // Base sleep duration
-	jitterRange := 100 * time.Millisecond // Max random jitter
+	baseSleep := 1000 * time.Millisecond  // Base sleep duration
+	jitterRange := 300 * time.Millisecond // Max random jitter
 	jitter := time.Duration(rand.Int63n(int64(jitterRange)))
 	sleepDuration := baseSleep + jitter
 	time.Sleep(sleepDuration)
